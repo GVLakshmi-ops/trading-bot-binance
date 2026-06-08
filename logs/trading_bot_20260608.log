@@ -1,0 +1,7 @@
+2026-06-08 06:13:52 | INFO     | trading_bot | Logging initialised — file: logs/trading_bot_20260608.log
+2026-06-08 06:13:52 | INFO     | trading_bot | Order request — MARKET BUY BTCUSDT qty=0.01 price=None stopPrice=None
+2026-06-08 06:13:52 | INFO     | trading_bot | Dry-run mode — skipping API call.
+2026-06-08 06:13:56 | INFO     | trading_bot | Logging initialised — file: logs/trading_bot_20260608.log
+2026-06-08 06:13:56 | ERROR    | trading_bot | Input validation failed: Symbol 'BAD SYMBOL!' contains invalid characters. Use alphanumeric only (e.g. BTCUSDT).
+2026-06-08 06:13:59 | INFO     | trading_bot | Logging initialised — file: logs/trading_bot_20260608.log
+2026-06-08 06:13:59 | ERROR    | trading_bot | Input validation failed: Price is required for LIMIT orders.
